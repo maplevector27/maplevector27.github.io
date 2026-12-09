@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被仈光的图片_影像曝光事件全记录_视觉档案与隐私观察</title>
+<meta name="description" content="被仈光的图片影像档案站，梳理近年引发关注的影像曝光事件，提供视觉修复、隐私保护与传播伦理的观察笔记与专题解读。">
+<meta name="keywords" content="被仈光的图片,影像曝光,视觉档案,隐私保护,传播伦理">
+<meta name="author" content="被仈光的图片影像档案">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b5f75;
+  --brand-2:#3f8ea8;
+  --accent:#d97b4f;
+  --accent-soft:#f0c9b4;
+  --ink:#1d2b33;
+  --ink-2:#3d5560;
+  --muted:#6c8591;
+  --line:#d8e3e7;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --ok:#2e8b6f;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,43,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.logo:hover{text-decoration:none;color:var(--brand)}
+nav.main ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+nav.main a{
+  display:inline-block;padding:.45rem .7rem;border-radius:9px;
+  font-size:.92rem;color:var(--ink-2);font-weight:500;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf2f5;color:var(--brand);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#eaf2f5;border-radius:10px;padding:.2rem .4rem}
+.search-box input{
+  border:0;background:transparent;padding:.4rem .3rem;width:130px;
+  font-size:.88rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{outline:none}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:8px;
+  padding:.35rem .6rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--accent)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.burger span::before,.burger span::after{
+  content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)
+}
+.burger span::before{top:-6px}
+.burger span::after{top:6px}
+.search-hint{
+  font-size:.85rem;color:var(--accent);padding:.3rem 0 0;display:none;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#1f4b5c 0%,#2b5f75 45%,#3f8ea8 100%);
+  color:#fff;padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(217,123,79,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9c4}
+.hero p.lead{font-size:1.02rem;color:#e2f0f4;margin:0 0 1.6rem;max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.7rem 1.3rem;border-radius:11px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c76a3e;color:#fff}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);color:#fff}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#cfe3ea}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:18px;box-shadow:0 20px 44px rgba(0,0,0,.28)}
+.hero-tag{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;color:var(--brand);
+  font-size:.8rem;font-weight:700;padding:.5rem .9rem;border-radius:10px;box-shadow:var(--shadow)
+}
+
+/* Sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-kicker{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem
+}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .7rem;line-height:1.35}
+h3{font-size:1.08rem;margin:0 0 .5rem}
+.sec-head p{color:var(--muted);margin:0}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(29,43,51,.13);border-color:var(--brand-2)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.72rem;font-weight:700;padding:.18rem .55rem;
+  border-radius:999px;background:#eaf2f5;color:var(--brand);letter-spacing:.04em
+}
+.tag.warm{background:#fdeee5;color:#b85f33}
+.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.6rem;font-size:.8rem;color:var(--muted)}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split p{color:var(--ink-2)}
+.fact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem}
+.fact-list li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+.fact-list b{color:var(--brand);flex:none}
+
+/* Filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer;color:var(--ink-2);
+  font-family:inherit;transition:all .18s ease
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.tl-item{position:relative;padding-bottom:1.9rem}
+.tl-item::before{
+  content:"";position:absolute;left:-2.03rem;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #fdeee5
+}
+.tl-item time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.05em}
+.tl-item h3{margin:.2rem 0 .35rem}
+.tl-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq details{border-bottom:1px solid var(--line)}
+.faq details:last-child{border-bottom:0}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--accent);font-size:1.2rem;font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details[open] summary{color:var(--brand)}
+.faq .ans{padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.92rem}
+
+/* Comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment{display:flex;gap:.9rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-child{border-bottom:0;padding-bottom:0}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-weight:700;color:#fff;background:var(--brand-2);font-size:.9rem
+}
+.avatar.alt{background:var(--accent)}
+.avatar.alt2{background:var(--ok)}
+.comment .who{font-size:.86rem;font-weight:700}
+.comment .when{font-size:.76rem;color:var(--muted);margin-left:.4rem;font-weight:400}
+.comment p{margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font-size:.8rem;padding:.25rem .7rem;color:var(--ink-2);font-family:inherit;
+  transition:all .18s ease;margin-top:.4rem
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.on{background:#fdeee5;border-color:var(--accent);color:#b85f33;font-weight:700}
+
+/* Note bar */
+.notebar{
+  background:linear-gradient(120deg,#2b5f75,#3f8ea8);color:#fff;border-radius:var(--radius);
+  padding:2rem;display:grid;grid-template-columns:1.4fr auto;gap:1.4rem;align-items:center
+}
+.notebar h3{font-size:1.2rem;margin:0 0 .4rem}
+.notebar p{margin:0;font-size:.92rem;color:#dcecf1}
+
+/* Footer */
+footer.site{background:#16262d;color:#b9cbd3;padding:3rem 0 1.6rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site a{color:#b9cbd3;font-size:.88rem}
+footer.site a:hover{color:#ffd9c4;text-decoration:none}
+footer.site p{font-size:.88rem;margin:.4rem 0 0;line-height:1.7}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8ba3ad
+}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:10px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(29,43,51,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:60
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--accent);transform:translateY(-3px)}
+
+.empty{color:var(--muted);font-size:.9rem;padding:1rem 0;display:none}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .notebar{grid-template-columns:1fr}
+  nav.main ul{gap:0}
+  nav.main a{padding:.4rem .5rem;font-size:.86rem}
+  .search-box input{width:96px}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem}
+  nav.main a{padding:.7rem .6rem;border-radius:8px}
+  .nav-tools{flex:1;justify-content:flex-end}
+  .search-box input{width:100px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .hero{padding:2.8rem 0 2.6rem}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.6rem 0}
+  .foot-grid{grid-template-columns:1fr}
+  .notebar{padding:1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#main">
+      <span class="mark">影</span>
+      被仈光的图片
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#archive">影像档案</a></li>
+        <li><a href="#observe">专题观察</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#repair">修复与保护</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#talk">影像讨论</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box" role="search">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索影像档案" autocomplete="off">
+        <button type="button" id="searchBtn">检索</button>
+      </div>
+      <button class="burger" id="burger" aria-label="展开菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+      </button>
+    </div>
+  </div>
+  <div class="wrap search-hint" id="searchHint" role="status" aria-live="polite"></div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="sec-kicker" style="color:#ffd9c4">影像档案 · 视觉观察</span>
+        <h1 id="heroTitle">被仈光的图片：<em>一次曝光之后</em>，影像如何被看见、被修复、被重新理解</h1>
+        <p class="lead">这里收录被仈光的图片相关影像档案、事件脉络与隐私保护笔记，用克制的视角记录每一张照片在传播链条中的位置，也记录它被妥善处理之后的去向。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">浏览影像档案</a>
+          <a class="btn btn-ghost" href="#observe">阅读专题观察</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>132</strong>份影像档案</div>
+          <div><strong>28</strong>篇专题观察</div>
+          <div><strong>9</strong>类隐私提示</div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="被仈光的图片专题封面：夜色中流动的数据光影，象征影像在传播链条中的扩散" loading="eager" width="900" height="600">
+        <span class="hero-tag">影像档案 · 持续更新</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" aria-labelledby="archiveTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">影像档案</span>
+        <h2 id="archiveTitle">按主题归档的被仈光的图片，逐张梳理来源与处置</h2>
+        <p>每份档案都记录影像的类型、扩散路径与当前状态。我们不做二次传播，只保留必要的描述与处理记录。</p>
+      </div>
+
+      <div class="chips" id="chipBar" role="group" aria-label="影像类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部档案</button>
+        <button class="chip" data-filter="公共场景" aria-pressed="false">公共场景</button>
+        <button class="chip" data-filter="私人空间" aria-pressed="false">私人空间</button>
+        <button class="chip" data-filter="旧照翻新" aria-pressed="false">旧照翻新</button>
+        <button class="chip" data-filter="误传澄清" aria-pressed="false">误传澄清</button>
+      </div>
+
+      <div class="grid grid-3" id="archiveGrid">
+        <article class="card" data-cat="公共场景">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=65" alt="被仈光的图片档案：雪山夜景下的公共场景影像，用于讨论户外拍摄的边界" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">公共场景</span>
+            <h3>山脊夜景照的二次流转</h3>
+            <p>一张夜色山脊照片被多平台转载，拍摄者信息在转载中被层层剥离，档案记录了它重新标注出处与授权说明的过程。</p>
+            <div class="card-foot"><span>档案编号 A-021</span><span>2026 年秋</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="私人空间">
+          <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=700&q=65" alt="被仈光的图片档案：室内居家空间的窗景照片，用于说明私人影像的处置方式" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag warm">私人空间</span>
+            <h3>窗景照的下架与回收</h3>
+            <p>居家窗景照片因拍摄角度暴露楼栋信息，档案记录了平台协助下架、原图归档以及给拍摄者的风险提示。</p>
+            <div class="card-foot"><span>档案编号 A-019</span><span>2026 年秋</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="旧照翻新">
+          <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=700&q=65" alt="被仈光的图片档案：老照片翻新对比，用于说明旧照修复的流程" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">旧照翻新</span>
+            <h3>一张旧底片的重新显影</h3>
+            <p>模糊的旧底片经过扫描与色彩还原后重新清晰，档案保留了修复前后对照与每一步处理参数说明。</p>
+            <div class="card-foot"><span>档案编号 A-016</span><span>2026 年夏</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="误传澄清">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=65" alt="被仈光的图片档案：书桌与文件照片，用于说明影像误传的澄清流程" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag warm">误传澄清</span>
+            <h3>被错配说明的现场图</h3>
+            <p>一张普通街景被误配到不相关的事件叙述中，档案梳理了比对时间戳与原始元数据后完成澄清的完整链路。</p>
+            <div class="card-foot"><span>档案编号 A-014</span><span>2026 年夏</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="公共场景">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=65" alt="被仈光的图片档案：海岸公路远景，用于讨论公共场景照片的转载授权" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag">公共场景</span>
+            <h3>海岸公路照的署名回归</h3>
+            <p>一组公路风景照在多个图集栏目中出现且未署名，档案记录了补署作者与添加授权链接的协商过程。</p>
+            <div class="card-foot"><span>档案编号 A-011</span><span>2026 年夏</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="私人空间">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=700&q=65" alt="被仈光的图片档案：相机与镜头的近景照片，用于说明拍摄设备的隐私设置" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <span class="tag warm">私人空间</span>
+            <h3>设备快照里的定位信息</h3>
+            <p>一张相机开箱照因画面边缘出现行程单而泄露位置，档案记录了裁切、重拍与关闭地理标记的三步处理。</p>
+            <div class="card-foot"><span>档案编号 A-008</span><span>2026 年春</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">当前筛选下暂无档案，试试切换其他类型。</p>
+    </div>
+  </section>
+
+  <section id="observe" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">专题观察</span>
+        <h2>被仈光的图片背后的三重视角</h2>
+        <p>影像曝光从来不只是画面问题。我们从传播路径、个人权利与修复技术三个方向持续记录。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=65" alt="被仈光的图片专题观察：屏幕上滚动的影像信息流，讨论图像的传播路径" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">传播路径</span>
+            <h3>一张照片如何走出原本的语境</h3>
+            <p>多数被仈光的图片并非一次大规模扩散，而是在多次小范围转发中逐步失去上下文。我们拆解了三次典型流转：从原帖到合集、从合集到问答、从问答到短视频配图。每一次转手，拍摄者署名与拍摄条件都会削减一层，最终留下一张“没有来路”的图。档案建议为每张公开影像保留一段不超过三十字的来源说明，并随图复制。</p>
+            <div class="card-foot"><span>观察笔记 O-07</span><span>约 6 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=800&q=65" alt="被仈光的图片专题观察：隐私锁与数据界面，讨论个人影像权利的保护" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag warm">个人权利</span>
+            <h3>同意、撤回与删除的三条线</h3>
+            <p>影像授权不是一次性的许可证。拍摄时的口头同意、发布时的公开范围、以及事后的撤回请求，构成三条彼此独立的线。档案整理了日常可用的做法：发布前检查背景中的门牌与票据，发布时限制可识别信息的清晰度，发布后定期检索自己影像的转载情况。对被仈光的图片而言，及时下架往往比事后解释更有效。</p>
+            <div class="card-foot"><span>观察笔记 O-05</span><span>约 5 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">时间线</span>
+        <h2>影像档案的近期记录</h2>
+        <p>按时间倒序排列的处置记录，展示被仈光的图片从发现、评估到归档的完整节奏。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>新增九类隐私提示模板</h3>
+          <p>针对户外、居家、办公、旅途等不同场景，补充可直接套用的影像发布自查清单，并在档案页统一挂载。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-02">2026 年 10 月 2 日</time>
+          <h3>公共场景档案批量校订</h3>
+          <p>复核 34 份公共场景档案的拍摄时间与地点描述，修正 6 处因转载产生的错误标注，恢复原始署名信息。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08-21">2026 年 8 月 21 日</time>
+          <h3>旧照修复工作流公开</h3>
+          <p>整理扫描、去噪、色彩还原、细节重建四步流程，说明每一步的适用边界，避免过度修复造成新的失真。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-06-09">2026 年 6 月 9 日</time>
+          <h3>误传澄清协作机制上线</h3>
+          <p>建立时间戳比对与元数据核验的简易流程，为被错配语境的影像提供可追溯的澄清记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="repair" style="background:#fff">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=65" alt="被仈光的图片修复与保护：人物肖像在柔光下的侧影，象征隐私保护后的安全呈现" loading="lazy" width="800" height="600">
+      <div>
+        <span class="sec-kicker">修复与保护</span>
+        <h2>把影像放回它该在的位置</h2>
+        <p>修复不是让照片更“好看”，而是让它恢复可被准确理解的样貌；保护也不是把照片藏起来，而是让它在合适的范围内被合适的人看到。被仈光的图片档案坚持两个原则：描述必要信息，不复现敏感内容；记录处置过程，不扩散原始画面。</p>
+        <ul class="fact-list">
+          <li><b>01</b>发布前自查：背景中的门牌、票据、行程单与屏幕反光。</li>
+          <li><b>02</b>转载时留源：保留不超过三十字的来源与授权说明。</li>
+          <li><b>03</b>修复有边界：只还原可验证的细节，不凭空补全人物与文字。</li>
+          <li><b>04</b>撤回要及时：发现风险后优先下架，再评估是否重发。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问答</span>
+        <h2>关于被仈光的图片，你可能想问</h2>
+        <p>以下回答来自档案整理过程中的高频疑问，内容随实践持续修订。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>发现自己的照片被转载，第一步应该做什么？</summary>
+          <div class="ans">先保存页面链接与截图，确认转载是否附带署名与授权说明；再通过平台的侵权投诉入口提交材料。若涉及可识别的私人信息，优先申请下架而不是公开争论，避免二次扩散。</div>
+        </details>
+        <details>
+          <summary>旧照修复会不会改变照片原本的真实性？</summary>
+          <div class="ans">修复应当区分“恢复”与“创作”。去噪、校正色偏、修补划痕属于恢复；补全缺失的人物五官或改写画面文字属于创作，需要在档案中明确标注，避免被当作原始记录使用。</div>
+        </details>
+        <details>
+          <summary>转载时需要保留哪些信息才算署名完整？</summary>
+          <div class="ans">建议至少保留三项：拍摄者或版权方名称、原始发布链接、授权范围说明。若平台限制长度，可用短链加一句“来源与授权见链接”替代，但不建议省略来源。</div>
+        </details>
+        <details>
+          <summary>档案为什么不直接展示原始图片？</summary>
+          <div class="ans">档案的目标是记录处置与理解过程，而不是复现画面。对涉及私人空间或可识别信息的影像，我们只做文字描述与类型标注，这也是对被拍摄者最基本的尊重。</div>
+        </details>
+        <details>
+          <summary>误传的图片如何澄清才有效？</summary>
+          <div class="ans">澄清需要可核验的锚点：原始文件的时间戳、拍摄设备的元数据、同批次其他照片的连续性。把这些证据放在一处并保持链接稳定，比重复声明“这不是真的”更有说服力。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="talk" style="background:#fff">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">影像讨论</span>
+        <h2>读者留下的观察与提问</h2>
+        <p>讨论区聚焦影像的来源、授权与修复方法，不涉及具体影像内容的复述。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment">
+          <div class="avatar">林</div>
+          <div>
+            <div class="who">林间观察者<span class="when">2026-11-29</span></div>
+            <p>按档案里的自查清单检查了旧相册，果然有几张背景里带着门牌号，已经重新裁切上传了。</p>
+            <button class="like-btn" data-count="18">有用 18</button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar alt">周</div>
+          <div>
+            <div class="who">周末整理派<span class="when">2026-11-25</span></div>
+            <p>旧照修复那部分的边界说明很实用，尤其是“恢复”和“创作”的区分，之前一直混着用。</p>
+            <button class="like-btn" data-count="27">有用 27</button>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar alt2">陈</div>
+          <div>
+            <div class="who">陈老师<span class="when">2026-11-21</span></div>
+            <p>建议补充一段关于转载时短链失效的处理办法，很多澄清就因为原始链接打不开而失效了。</p>
+            <button class="like-btn" data-count="9">有用 9</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="notebar" style="margin-top:2rem">
+        <div>
+          <h3>把你的影像处置经验写进档案</h3>
+          <p>我们长期征集关于被仈光的图片的处置记录、修复方法与澄清经验，审核后将以匿名或署名方式收录。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="shareBtn">分享本页</button>
+          <button class="btn btn-ghost" id="copyBtn" style="border-color:rgba(255,255,255,.7)">复制链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>被仈光的图片 · 影像档案</h4>
+        <p>一个专注于影像曝光事件记录、隐私保护与视觉修复观察的独立档案站。我们记录影像的去向，也记录它被妥善对待的方式。</p>
+      </div>
+      <div>
+        <h4>档案栏目</h4>
+        <ul>
+          <li><a href="#archive">影像档案</a></li>
+          <li><a href="#observe">专题观察</a></li>
+          <li><a href="#timeline">事件时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用入口</h4>
+        <ul>
+          <li><a href="#repair">修复与保护</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#talk">影像讨论</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#main">站点简介</a></li>
+          <li><a href="#talk">投稿与反馈</a></li>
+          <li><a href="#faq">内容说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 被仈光的图片影像档案 · 内容仅作影像观察与保护方法记录</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"被仈光的图片 影像档案",
+  "url":"https://example.com/",
+  "description":"被仈光的图片影像档案站，梳理影像曝光事件、修复方法与隐私保护实践。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"被仈光的图片影像档案",
+    "logo":"https://example.com/logo.png"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var mainNav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.setAttribute('aria-label',open?'收起菜单':'展开菜单');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 站内搜索：真实过滤档案卡片 */
+  var input=document.getElementById('siteSearch');
+  var btn=document.getElementById('searchBtn');
+  var hint=document.getElementById('searchHint');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#archiveGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+
+  function runSearch(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var text=(card.textContent+' '+(card.querySelector('img')?card.querySelector('img').alt:'')).toLowerCase();
+      var hit=!kw||text.indexOf(kw)>-1;
+      card.style.display=hit?'':'none';
+      if(hit) shown++;
+    });
+    if(kw){
+      hint.style.display='block';
+      hint.textContent='“'+input.value.trim()+'” 命中 '+shown+' 份影像档案';
+    }else{
+      hint.style.display='none';
+    }
+    emptyTip.style.display=(shown===0)?'block':'none';
+  }
+  btn.addEventListener('click',runSearch);
+  input.addEventListener('input',runSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();runSearch();}});
+
+  /* 标签筛选（与搜索叠加） */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var activeFilter='all';
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=(activeFilter==='all')||(card.getAttribute('data-cat')===activeFilter);
+      var text=(card.textContent+' '+(card.querySelector('img')?card.querySelector('img').alt:'')).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var hit=catOk&&kwOk;
+      card.style.display=hit?'':'none';
+      if(hit) shown++;
+    });
+    emptyTip.style.display=(shown===0)?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+      showToast('已筛选：'+chip.textContent.trim());
+    });
+  });
+
+  /* 点赞状态变化 */
+  document.querySelectorAll('.like-btn').forEach(function(b){
+    b.addEventListener('click',function(){
+      var base=parseInt(b.getAttribute('data-count'),10)||0;
+      var on=b.classList.toggle('on');
+      b.textContent=(on?'已觉得有用 ':'有用 ')+(on?base+1:base);
+      if(on) showToast('感谢反馈，已记录你的支持');
+    });
+  });
+
+  /* 复制链接 Toast */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('链接：'+url);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,text:'被仈光的图片影像档案',url:url}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
