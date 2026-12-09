@@ -1,0 +1,911 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杏桃传媒_品牌内容营销与短视频制作_形象策划服务</title>
+<meta name="description" content="杏桃传媒专注品牌内容营销、短视频制作与形象策划，提供从创意策略到拍摄剪辑的一站式服务，助力中小品牌稳步增长与长期口碑沉淀。">
+<meta name="keywords" content="杏桃传媒,品牌内容营销,短视频制作,形象策划">
+<meta name="author" content="杏桃传媒">
+<link rel="canonical" href="https://www.xingtaomedia.example/">
+<meta property="og:title" content="杏桃传媒_品牌内容营销与短视频制作_形象策划服务">
+<meta property="og:description" content="杏桃传媒专注品牌内容营销、短视频制作与形象策划，一站式创意与制作服务。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --main:#c2455e;
+  --main-deep:#8e2740;
+  --main-soft:#f7e6ea;
+  --accent:#2f7d72;
+  --accent-soft:#e3f1ee;
+  --ink:#22262b;
+  --ink-2:#4a525c;
+  --ink-3:#6d7681;
+  --line:#e6e2e4;
+  --bg:#fbfaf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(34,38,43,.08);
+  --shadow-hover:0 14px 34px rgba(142,39,64,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Helvetica Neue","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--main-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--main);text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);letter-spacing:.01em;}
+h1{font-size:clamp(1.7rem,3.6vw,2.6rem);}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+ul,ol{margin:0 0 1em;padding-left:1.2em;color:var(--ink-2);}
+li{margin-bottom:.4em;}
+.wrap{width:min(1160px,92%);margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--main-deep);color:#fff;padding:.6em 1em;z-index:200;border-radius:0 0 8px 0;}
+.skip-link:focus{left:0;}
+
+/* 顶部条 */
+.topbar{background:var(--main-deep);color:#fdeef2;font-size:.82rem;}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 0;flex-wrap:wrap;}
+.topbar span{opacity:.92;}
+
+/* 导航 */
+header.site-head{position:sticky;top:0;z-index:100;background:rgba(251,250,249,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.25rem;color:var(--main-deep);letter-spacing:.04em;}
+.logo:hover{text-decoration:none;color:var(--main);}
+.logo-mark{width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,var(--main),#e8819a);display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;flex:0 0 auto;}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;}
+.nav-links a{display:block;padding:.5rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;transition:background .2s,color .2s;}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--main-soft);color:var(--main-deep);text-decoration:none;}
+.nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);}
+.nav-toggle:focus-visible{outline:3px solid var(--main-soft);outline-offset:2px;}
+
+/* Hero */
+.hero{position:relative;background:linear-gradient(155deg,#fdf3f5 0%,#f7f2f3 45%,#eef5f3 100%);overflow:hidden;}
+.hero::after{content:"";position:absolute;width:420px;height:420px;right:-120px;top:-140px;border-radius:50%;background:radial-gradient(circle,rgba(194,69,94,.16),transparent 68%);pointer-events:none;}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;padding:clamp(2rem,5vw,4.5rem) 0;}
+.hero h1 em{font-style:normal;color:var(--main-deep);}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:34em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none;}
+.hero-tags li{background:#fff;border:1px solid var(--line);color:var(--ink-3);border-radius:999px;padding:.28rem .8rem;font-size:.82rem;margin:0;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;}
+.btn-primary{background:var(--main-deep);color:#fff;box-shadow:0 6px 18px rgba(142,39,64,.22);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--main);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-hover);}
+.btn-ghost{background:#fff;color:var(--main-deep);border-color:#ecd7dd;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--main-soft);text-decoration:none;transform:translateY(-2px);}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;color:#fff;font-size:.85rem;background:linear-gradient(to top,rgba(34,38,43,.72),transparent);}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;text-align:center;transition:transform .2s,box-shadow .2s;}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.stat b{display:block;font-size:clamp(1.4rem,2.4vw,1.85rem);color:var(--main-deep);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-3);}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:46em;margin-bottom:2rem;}
+.sec-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:.5rem;}
+.sec-head p{margin-bottom:0;}
+
+/* 服务卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#e9cdd5;}
+.card .icon{width:44px;height:44px;border-radius:12px;background:var(--main-soft);color:var(--main-deep);display:grid;place-items:center;font-weight:700;margin-bottom:.9rem;font-size:1.05rem;}
+.card h3{margin-bottom:.5rem;}
+.card p{font-size:.94rem;margin-bottom:.6rem;}
+.card ul{font-size:.9rem;margin-bottom:0;}
+
+/* 作品 / 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;transition:all .18s;}
+.chip:hover{border-color:#e3c2cb;color:var(--main-deep);}
+.chip[aria-pressed="true"]{background:var(--main-deep);border-color:var(--main-deep);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--main-soft);outline-offset:2px;}
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.work{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);}
+.work img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.work-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.work-body .tag{font-size:.76rem;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:.12rem .5rem;align-self:flex-start;margin-bottom:.5rem;}
+.work-body h3{font-size:1.05rem;margin-bottom:.4rem;}
+.work-body p{font-size:.9rem;margin-bottom:.9rem;flex:1;}
+.work-actions{display:flex;gap:.6rem;align-items:center;border-top:1px dashed var(--line);padding-top:.7rem;}
+.act-btn{background:none;border:1px solid var(--line);border-radius:8px;padding:.3rem .65rem;font-size:.82rem;color:var(--ink-3);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;}
+.act-btn:hover{border-color:#e3c2cb;color:var(--main-deep);}
+.act-btn[data-on="1"]{background:var(--main-soft);border-color:#eccfd6;color:var(--main-deep);font-weight:600;}
+.act-btn:focus-visible{outline:3px solid var(--main-soft);outline-offset:2px;}
+.empty-tip{display:none;text-align:center;color:var(--ink-3);padding:2.5rem 0;font-size:.95rem;}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.about-img{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+.about-img img{aspect-ratio:5/4;object-fit:cover;}
+.about-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.about-list li{background:#fff;border-left:3px solid var(--main);border-radius:0 10px 10px 0;padding:.6rem .9rem;font-size:.93rem;color:var(--ink-2);margin:0;}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step;}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;transition:transform .2s,box-shadow .2s;}
+.step:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+.step::before{counter-increment:step;content:"0" counter(step);font-size:1.5rem;font-weight:800;color:#f0dde2;display:block;line-height:1;margin-bottom:.5rem;}
+.step h3{font-size:1rem;margin-bottom:.4rem;}
+.step p{font-size:.88rem;margin-bottom:0;}
+
+/* 资讯 */
+.news{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem;}
+.news-main{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.news-main img{aspect-ratio:16/8;object-fit:cover;width:100%;}
+.news-main .body{padding:1.3rem 1.4rem 1.5rem;}
+.news-main time{font-size:.8rem;color:var(--ink-3);}
+.news-list{display:grid;gap:.8rem;align-content:start;}
+.news-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;transition:border-color .18s,background .18s;}
+.news-item:hover{border-color:#e9cdd5;background:#fffdfd;}
+.news-item time{font-size:.76rem;color:var(--accent);font-weight:600;}
+.news-item h3{font-size:.98rem;margin:.2rem 0 .3rem;}
+.news-item p{font-size:.86rem;margin:0;}
+
+/* 评论 */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;}
+.comment-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:1rem;}
+.comment-head h3{margin:0;}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-top:1px solid var(--line);}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(140deg,var(--accent),#7cc0b4);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:0 0 auto;}
+.comment-body b{font-size:.92rem;color:var(--ink);}
+.comment-body p{font-size:.9rem;margin:.2rem 0 0;}
+.comment-extra{display:none;}
+.comment-extra.show{display:block;}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px;}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;}
+.faq-q:hover{color:var(--main-deep);}
+.faq-q:focus-visible{outline:3px solid var(--main-soft);outline-offset:-3px;}
+.faq-q .sign{color:var(--main);font-size:1.2rem;transition:transform .2s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-a p{padding:0 1.2rem 1rem;margin:0;font-size:.93rem;}
+
+/* 联系 */
+.contact{background:linear-gradient(150deg,#fdf3f5,#eef5f3);border-radius:20px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start;}
+.contact h2{margin-bottom:.6rem;}
+.form-field{display:grid;gap:.6rem;margin-bottom:.9rem;}
+.form-field label{font-size:.88rem;color:var(--ink-2);font-weight:600;}
+.form-field input,.form-field textarea{width:100%;padding:.65rem .8rem;border:1px solid #d9d2d5;border-radius:10px;font:inherit;font-size:.92rem;background:#fff;color:var(--ink);}
+.form-field input:focus,.form-field textarea:focus{outline:3px solid var(--main-soft);border-color:var(--main);}
+.form-note{font-size:.8rem;color:var(--ink-3);margin-top:.5rem;}
+.form-msg{display:none;background:var(--accent-soft);color:#1f5c54;border-radius:10px;padding:.6rem .9rem;font-size:.88rem;margin-top:.7rem;}
+.form-msg.show{display:block;}
+.contact-info{list-style:none;padding:0;margin:0;display:grid;gap:.8rem;font-size:.92rem;}
+.contact-info li{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;margin:0;}
+
+/* 页脚 */
+footer.site-foot{background:#232a2b;color:#c9d4d2;margin-top:2rem;padding:2.6rem 0 1.2rem;}
+footer.site-foot a{color:#e9d9dc;}
+footer.site-foot a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:1.8rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid p,.foot-grid li{font-size:.88rem;color:#b3c0be;}
+.foot-grid ul{list-style:none;padding:0;margin:0;}
+.foot-grid li{margin-bottom:.4rem;}
+.foot-bottom{border-top:1px solid #3a4244;margin-top:2rem;padding-top:1rem;font-size:.8rem;color:#93a3a1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.foot-bottom p{margin:0;color:#93a3a1;font-size:.8rem;}
+
+/* 回到顶部 */
+.to-top{position:fixed;right:clamp(12px,3vw,28px);bottom:clamp(14px,4vw,30px);width:44px;height:44px;border-radius:50%;border:0;background:var(--main-deep);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:0 8px 20px rgba(142,39,64,.32);opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;z-index:120;}
+.to-top.show{opacity:1;visibility:visible;transform:none;}
+.to-top:hover{background:var(--main);}
+.to-top:focus-visible{outline:3px solid #fff;outline-offset:2px;}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#232a2b;color:#fff;padding:.62rem 1.1rem;border-radius:999px;font-size:.86rem;opacity:0;visibility:hidden;transition:all .25s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.25);}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(24,28,30,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:300;}
+.modal-mask.show{display:flex;}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem 1.6rem 1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.92rem;}
+.modal-close{background:var(--main-soft);border:0;color:var(--main-deep);border-radius:8px;padding:.4rem .9rem;font-size:.88rem;cursor:pointer;}
+.modal-close:hover{background:#f0d5dc;}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;}
+  .grid-3,.works{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .about-grid,.news,.contact{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  body{font-size:15.5px;}
+  .nav-toggle{display:block;}
+  .nav-links{display:none;position:absolute;left:4%;right:4%;top:100%;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);padding:.6rem;flex-direction:column;align-items:stretch;gap:.15rem;}
+  .nav-links.open{display:flex;}
+  .nav-links a{padding:.7rem .8rem;}
+  .nav-bar{position:relative;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3,.works{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .topbar .wrap{justify-content:center;text-align:center;font-size:.78rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-tags li{font-size:.78rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>品牌内容与影像制作 · 全年档期开放预约</span>
+    <span>服务咨询：周一至周六 09:30–18:30</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="杏桃传媒首页">
+      <span class="logo-mark" aria-hidden="true">杏</span>杏桃传媒
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#service">服务范围</a></li>
+        <li><a href="#works">案例作品</a></li>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>杏桃传媒：让品牌被看见，也被<em>记住</em></h1>
+        <p class="lead">杏桃传媒是一家专注品牌内容营销与短视频制作的内容机构。从品牌定位、创意脚本到拍摄剪辑与投放复盘，我们用可执行的内容方案，帮助成长型品牌把故事讲清、把口碑做实。成立以来，团队已为生活消费、家居、文旅与本地服务等领域的客户，交付了数百支影像作品与系列内容栏目。</p>
+        <ul class="hero-tags">
+          <li>品牌内容营销</li>
+          <li>短视频制作</li>
+          <li>形象策划</li>
+          <li>栏目化运营</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">预约内容咨询</a>
+          <a class="btn btn-ghost" href="#works">查看案例作品</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=80" alt="杏桃传媒内容团队在拍摄现场讨论短视频分镜与品牌脚本" width="1200" height="900" loading="eager">
+        <figcaption>内容策划会现场：从品牌调性到镜头语言的逐条拆解</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" aria-label="杏桃传媒服务数据概览">
+      <div class="stat"><b>380+</b><span>交付影像作品</span></div>
+      <div class="stat"><b>64</b><span>合作品牌客户</span></div>
+      <div class="stat"><b>9</b><span>年内容从业经验</span></div>
+      <div class="stat"><b>96%</b><span>客户续约与转介</span></div>
+    </div>
+  </div>
+
+  <section id="service" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">SERVICE</span>
+        <h2 id="service-title">杏桃传媒的四类核心服务</h2>
+        <p>内容不是一次性交付，而是一套可以持续运转的系统。杏桃传媒把服务拆成策略、影像、栏目与传播四个环节，客户可以整包委托，也可以按需单点合作。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">策</div>
+          <h3>品牌内容策略</h3>
+          <p>从用户画像、竞品内容盘点出发，梳理品牌一句话主张与内容主线，形成可执行的季度选题地图。</p>
+          <ul>
+            <li>品牌叙事与话语体系梳理</li>
+            <li>内容选题库与栏目规划</li>
+            <li>账号人设与视觉基调建议</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">影</div>
+          <h3>短视频与宣传片制作</h3>
+          <p>杏桃传媒配备自有拍摄与后期小组，覆盖脚本、分镜、拍摄、剪辑、调色与字幕包装的完整链路。</p>
+          <ul>
+            <li>品牌形象片与产品短片</li>
+            <li>门店探访、人物访谈纪录</li>
+            <li>竖版短视频批量生产</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">栏</div>
+          <h3>栏目化内容运营</h3>
+          <p>围绕固定主题做长线栏目，让内容形成识别度，降低每条内容重新解释品牌的成本。</p>
+          <ul>
+            <li>栏目命名与片头模板</li>
+            <li>月度更新节奏与排期</li>
+            <li>数据复盘与选题迭代</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">形</div>
+          <h3>形象策划与视觉统一</h3>
+          <p>把品牌形象落到可复用的视觉规范上，包括色调、字体、构图习惯与出镜表达方式。</p>
+          <ul>
+            <li>视觉识别要点整理</li>
+            <li>拍摄场景与道具清单</li>
+            <li>出镜人物表达训练</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">播</div>
+          <h3>内容分发与投放协同</h3>
+          <p>内容做好只是第一步，杏桃传媒会与客户一同确定首发平台、二次剪辑与投放节奏。</p>
+          <ul>
+            <li>多平台版本适配</li>
+            <li>标题与封面测试建议</li>
+            <li>阶段性传播效果复盘</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">培</div>
+          <h3>内部内容能力共建</h3>
+          <p>为有自运营需求的团队提供培训与陪跑，把方法留在客户内部，减少长期外包依赖。</p>
+          <ul>
+            <li>手机拍摄与剪辑工作坊</li>
+            <li>选题会主持与复盘陪跑</li>
+            <li>内容资产归档规范</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WORKS</span>
+        <h2 id="works-title">案例作品与内容样片</h2>
+        <p>下面展示的是杏桃传媒近期交付的部分内容项目。点击标签可以按内容类型筛选，便于快速找到与自身行业接近的参考。</p>
+      </div>
+      <div class="filters" role="group" aria-label="案例类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="brand" aria-pressed="false">品牌形象</button>
+        <button class="chip" data-filter="short" aria-pressed="false">短视频</button>
+        <button class="chip" data-filter="interview" aria-pressed="false">人物访谈</button>
+        <button class="chip" data-filter="store" aria-pressed="false">空间与门店</button>
+      </div>
+
+      <div class="works" id="workGrid">
+        <article class="work" data-type="brand">
+          <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=900&q=80" alt="杏桃传媒为家居品牌拍摄的形象片工作场景" width="900" height="560" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌形象</span>
+            <h3>家居品牌年度形象片</h3>
+            <p>以「一日之家」为叙事线索，把产品放回真实生活动线中呈现，避免硬性卖点罗列，成片在门店大屏与线上同步投放。</p>
+            <div class="work-actions">
+              <button class="act-btn" data-like aria-pressed="false">喜欢 <span class="like-num">128</span></button>
+              <button class="act-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-type="short">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="杏桃传媒竖版短视频系列拍摄中的城市街头镜头" width="900" height="560" loading="lazy">
+          <div class="work-body">
+            <span class="tag">短视频</span>
+            <h3>城市生活竖版系列</h3>
+            <p>十二支竖版短片组成的城市生活系列，采用统一片头与字幕模板，保持栏目识别度的同时降低单条制作成本。</p>
+            <div class="work-actions">
+              <button class="act-btn" data-like aria-pressed="false">喜欢 <span class="like-num">204</span></button>
+              <button class="act-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-type="interview">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=80" alt="杏桃传媒人物访谈栏目拍摄现场的主创对谈" width="900" height="560" loading="lazy">
+          <div class="work-body">
+            <span class="tag">人物访谈</span>
+            <h3>主理人访谈栏目</h3>
+            <p>以固定五问结构访谈本地品牌主理人，杏桃传媒负责提纲设计、双机位拍摄与后期包装，形成可长期更新的内容资产。</p>
+            <div class="work-actions">
+              <button class="act-btn" data-like aria-pressed="false">喜欢 <span class="like-num">96</span></button>
+              <button class="act-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-type="store">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=80" alt="杏桃传媒为零售门店拍摄空间导览内容的货架与陈列" width="900" height="560" loading="lazy">
+          <div class="work-body">
+            <span class="tag">空间与门店</span>
+            <h3>零售空间导览片</h3>
+            <p>用一条三分钟的导览片讲清门店动线与陈列逻辑，同时剪出六条短视频用于社媒分发，提升到店前的预期管理。</p>
+            <div class="work-actions">
+              <button class="act-btn" data-like aria-pressed="false">喜欢 <span class="like-num">151</span></button>
+              <button class="act-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-type="brand">
+          <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80" alt="杏桃传媒为服务品牌拍摄团队协作场景的招募宣传片" width="900" height="560" loading="lazy">
+          <div class="work-body">
+            <span class="tag">品牌形象</span>
+            <h3>服务品牌招募宣传片</h3>
+            <p>以真实员工出镜讲述成长路径，替代传统口播式招聘广告，杏桃传媒同步输出了图文与短片两个版本。</p>
+            <div class="work-actions">
+              <button class="act-btn" data-like aria-pressed="false">喜欢 <span class="like-num">87</span></button>
+              <button class="act-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="work" data-type="short">
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="杏桃传媒在摄影棚内拍摄产品细节短视频的灯光布置" width="900" height="560" loading="lazy">
+          <div class="work-body">
+            <span class="tag">短视频</span>
+            <h3>产品细节系列短片</h3>
+            <p>针对电商详情页与短视频平台的双重需求，采用同场景多机位拍摄，一次布景产出多平台可用的素材。</p>
+            <div class="work-actions">
+              <button class="act-btn" data-like aria-pressed="false">喜欢 <span class="like-num">173</span></button>
+              <button class="act-btn" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该类型下暂无可展示的案例，欢迎直接联系杏桃传媒获取更多样片。</p>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80" alt="杏桃传媒团队成员在会议桌前讨论品牌内容方案与排期" width="1000" height="800" loading="lazy">
+        </div>
+        <div>
+          <span class="eyebrow">ABOUT</span>
+          <h2 id="about-title">关于杏桃传媒</h2>
+          <p>杏桃传媒起步于一支小型纪录片拍摄小组，因为长期帮客户记录真实的经营日常，逐渐形成了「先理解业务，再谈创意」的工作习惯。今天，杏桃传媒由策划、导演、摄影、剪辑与运营组成，团队规模保持在可以深度参与每个项目的程度，不做流水线式的批量交付。</p>
+          <p>在杏桃传媒的判断里，好的品牌内容至少要同时满足三件事：说得清、看得下去、留得住。说得清是策略问题，看得下去是制作问题，留得住则依赖长期的栏目化运营。围绕这三点，杏桃传媒与客户一起把内容从「一次性任务」变成「可持续资产」。</p>
+          <ul class="about-list">
+            <li>深度参与：每个项目由固定主创全程跟进，避免执行断层。</li>
+            <li>真实优先：尊重拍摄对象的真实状态，减少摆拍感与过度修饰。</li>
+            <li>数据复盘：项目结束后提供内容表现复盘与后续选题建议。</li>
+            <li>长期协作：多数客户以季度或年度方式续约，形成稳定内容节奏。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">PROCESS</span>
+        <h2 id="process-title">与杏桃传媒合作的四个阶段</h2>
+        <p>清晰的过程能减少沟通成本。杏桃传媒通常把一次合作拆为四个阶段，每个阶段都有明确的交付物与确认节点。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>需求对齐</h3>
+          <p>一次 60 分钟的需求会，确认目标受众、使用场景与预算区间，形成项目简报。</p>
+        </article>
+        <article class="step">
+          <h3>方案与脚本</h3>
+          <p>输出内容方向、参考片与逐条脚本，客户确认后再进入筹备，避免拍摄阶段反复。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄与后期</h3>
+          <p>按通告执行拍摄，剪辑阶段提供两轮修改，字幕、音乐与调色同步完成。</p>
+        </article>
+        <article class="step">
+          <h3>交付与复盘</h3>
+          <p>交付成片与平台适配版本，并在一至两个月内回看数据，讨论下一阶段选题。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">INSIGHT</span>
+        <h2 id="news-title">行业观察与内容笔记</h2>
+        <p>杏桃传媒把项目中的经验整理成短笔记，记录内容行业正在发生的变化，供正在做品牌内容的朋友参考。</p>
+      </div>
+      <div class="news">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=80" alt="杏桃传媒内容笔记中提到的小团队协作与选题讨论场景" width="1200" height="600" loading="lazy">
+          <div class="body">
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+            <h3>从「一条爆款」到「稳定输出」：成长型品牌的内容节奏</h3>
+            <p>许多品牌在第一次内容合作时，最关心的是能否出现一条高传播的短片。但在杏桃传媒的实际项目复盘中，单条内容的爆发往往难以复制，真正带来持续咨询的，是稳定更新的栏目和前后一致的形象表达。建议品牌把预算拆成两部分：一部分用于季度性的形象作品，确立调性；另一部分用于高频的轻量内容，保持存在感。两者交替推进，比把所有资源压在单条作品上更稳妥。</p>
+            <p>在具体执行上，可以先确定一个固定栏目名与视觉模板，再围绕它积累素材。素材库越完整，单条内容的边际成本越低，团队也更容易在节奏中发现问题、调整方向。</p>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-10-29">2026-10-29</time>
+            <h3>真实感为什么在短视频里越来越重要</h3>
+            <p>过度精致的画面容易让观众产生距离感，适当的现场声与生活化动作，反而有助于建立信任。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-09">2026-10-09</time>
+            <h3>访谈类内容的提问设计</h3>
+            <p>好问题比好设备更能决定访谈质量。杏桃传媒习惯把问题分为事实层、选择层与观点层三类。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-21">2026-09-21</time>
+            <h3>一次布景，多平台产出</h3>
+            <p>拍摄前就规划好横竖版构图与剪辑点，可以显著降低多平台适配带来的重复成本。</p>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-09-02">2026-09-02</time>
+            <h3>形象策划不是换一套视觉</h3>
+            <p>形象策划的重点是统一表达习惯，让不同的人在不同场景里也能说出同一个品牌语气。</p>
+          </article>
+        </div>
+      </div>
+      <div class="comment-box" style="margin-top:1.6rem;">
+        <div class="comment-head">
+          <h3>读者留言</h3>
+          <button class="act-btn" id="commentToggle" aria-expanded="false" aria-controls="commentExtra">展开更多留言</button>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">林</div>
+          <div class="comment-body">
+            <b>林女士</b>
+            <p>我们是一个小型家居品牌，看完关于内容节奏的笔记很有共鸣，正在考虑做季度栏目。</p>
+          </div>
+        </div>
+        <div class="comment">
+          <div class="avatar" aria-hidden="true">周</div>
+          <div class="comment-body">
+            <b>周先生</b>
+            <p>访谈类内容的提问分层很实用，已经在内部选题会上试用了。</p>
+          </div>
+        </div>
+        <div class="comment-extra" id="commentExtra">
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div class="comment-body">
+              <b>陈小姐</b>
+              <p>想问下杏桃传媒是否接外地的拍摄项目，我们门店在周边城市。</p>
+            </div>
+          </div>
+          <div class="comment">
+            <div class="avatar" aria-hidden="true">吴</div>
+            <div class="comment-body">
+              <b>吴先生</b>
+              <p>一次布景多平台产出这点确实省钱，关键是前期脚本要写得足够细。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于杏桃传媒的常见问题</h2>
+        <p>以下是合作前咨询频率较高的几个问题，若没有覆盖到你的疑问，欢迎通过页面底部的表单留言。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">杏桃传媒主要服务什么类型的客户？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前以生活消费、家居、文旅与本地服务品牌为主，也承接部分机构的内容培训需求。团队更擅长需要真实场景与人物出镜的内容项目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个短视频项目通常需要多久？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>单支短视频从确认脚本到交付成片，常规周期为两到三周；系列内容会按排期分批推进。若档期紧张，杏桃传媒会提前与客户沟通可行的最小方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只委托部分环节吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。杏桃传媒支持只做脚本、只做拍摄或只做后期包装的分段合作，但会建议至少保留策略与脚本环节，以保证成片方向一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">修改次数如何计算？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>脚本阶段包含两轮整体调整，后期阶段包含两轮修改。超出部分按实际工作量评估，项目开始前会在合作说明中写清楚。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">素材版权归属怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>交付成片的使用权归客户所有，杏桃传媒在获得授权后可将项目用于案例展示。使用的音乐与字体均按可商用范围选择，并在交付时说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <span class="eyebrow">CONTACT</span>
+          <h2 id="contact-title">和杏桃传媒聊聊你的内容计划</h2>
+          <p>无论是准备启动第一支品牌片，还是想为已有的内容栏目做一次系统梳理，都可以先留言说明需求。杏桃传媒会在两个工作日内回复，并给出初步的方向建议与档期说明。</p>
+          <ul class="contact-info">
+            <li>项目咨询：合作意向与预算区间说明，方便快速匹配方案</li>
+            <li>内容培训：团队拍摄与选题工作坊，可按人数定制</li>
+            <li>媒体与转载：如需引用本页内容，请注明来源为杏桃传媒</li>
+          </ul>
+        </div>
+        <form id="contactForm" novalidate>
+          <div class="form-field">
+            <label for="name">称呼</label>
+            <input id="name" name="name" type="text" placeholder="怎么称呼你" autocomplete="name">
+          </div>
+          <div class="form-field">
+            <label for="contactWay">联系方式</label>
+            <input id="contactWay" name="contactWay" type="text" placeholder="手机号或邮箱" autocomplete="email">
+          </div>
+          <div class="form-field">
+            <label for="message">需求简述</label>
+            <textarea id="message" name="message" rows="4" placeholder="行业、想要的内容类型与大致时间安排"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit">提交需求</button>
+          <p class="form-note">提交后仅用于项目沟通，不会用于其他用途。</p>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>杏桃传媒</h3>
+        <p>品牌内容营销与短视频制作机构，专注形象策划与栏目化内容运营，帮助成长型品牌建立稳定的表达方式。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#service">服务范围</a></li>
+          <li><a href="#works">案例作品</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#process">合作流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#works">品牌形象片</a></li>
+          <li><a href="#works">短视频制作</a></li>
+          <li><a href="#works">人物访谈</a></li>
+          <li><a href="#news">行业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <ul>
+          <li>项目咨询：周一至周六 09:30–18:30</li>
+          <li>合作邮箱：hello@xingtaomedia.example</li>
+          <li>办公地址：城市创意园 3 号楼 2 层</li>
+          <li><a href="#contact">填写需求表单</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 杏桃传媒 版权所有 · 品牌内容营销 / 短视频制作 / 形象策划</p>
+      <p>本页面信息以实际沟通为准</p>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容已更新。</p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "杏桃传媒",
+  "url": "https://www.xingtaomedia.example/",
+  "description": "杏桃传媒专注品牌内容营销、短视频制作与形象策划，提供从创意策略到拍摄剪辑的一站式内容服务。",
+  "foundingDate": "2017",
+  "areaServed": "CN",
+  "knowsAbout": ["品牌内容营销", "短视频制作", "形象策划", "栏目化内容运营"],
+  "sameAs": ["https://www.xingtaomedia.example/"]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    mask.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* 案例筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var works = document.querySelectorAll('#workGrid .work');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var count = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.getAttribute('data-type') === f);
+        w.style.display = match ? '' : 'none';
+        if(match) count++;
+      });
+      emptyTip.style.display = count ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(on){
+        numEl.textContent = n - 1;
+        btn.setAttribute('data-on','0');
+        btn.setAttribute('aria-pressed','false');
+      }else{
+        numEl.textContent = n + 1;
+        btn.setAttribute('data-on','1');
+        btn.setAttribute('aria-pressed','true');
+        showToast('已记录你的喜欢');
+      }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === '1';
+      btn.setAttribute('data-on', on ? '0' : '1');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* 评论展开 */
+  var cToggle = document.getElementById('commentToggle');
+  var cExtra = document.getElementById('commentExtra');
+  cToggle.addEventListener('click', function(){
+    var open = cExtra.classList.toggle('show');
+    cToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    cToggle.textContent = open ? '收起留言' : '展开更多留言';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 表单 */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var way = document.getElementById('contactWay').value.trim();
+    var msg = document.getElementById('message').value.trim();
+    if(!name || !way){
+      formMsg.textContent = '请填写称呼与联系方式，方便我们回复。';
+      formMsg.classList.add('show');
+      formMsg.style.background = '#fbe9ec';
+      formMsg.style.color = '#8e2740';
+      return;
+    }
+    if(msg.length < 4){
+      formMsg.textContent = '请简单描述一下需求，至少四个字。';
+      formMsg.classList.add('show');
+      formMsg.style.background = '#fbe9ec';
+      formMsg.style.color = '#8e2740';
+      return;
+    }
+    formMsg.textContent = '已收到你的需求，杏桃传媒会在两个工作日内与你联系。';
+    formMsg.style.background = '';
+    formMsg.style.color = '';
+    formMsg.classList.add('show');
+    form.reset();
+    showToast('需求已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+    showToast('已回到顶部');
+  });
+})();
+</script>
+</body>
+</html>
